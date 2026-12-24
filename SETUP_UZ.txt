@@ -1,0 +1,19 @@
+SMART CUSTOMER CHURN PREDICTION SYSTEM
+1. C:\AI_Projects\Smart_Customer_Churn_Prediction papkasini yarating.
+2. Loyiha ZIP faylini shu papkaga Extract qiling. Kaggle ZIP alohida: ichidan CSV faylni oching.
+3. VS Code File -> Open Folder orqali loyiha papkasini oching.
+4. Terminal (PowerShell):
+   python -m venv .venv
+   Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
+   .\.venv\Scripts\Activate.ps1
+   python -m pip install -r requirements.txt
+   python -m unittest discover -v
+   python -m streamlit run app.py
+5. Sidebar -> Upload training data -> permission ni belgilang -> Kaggle CSV faylni tanlang.
+6. Telco target: Churn. Positive label: Yes. Customer identifier: customerID.
+   Predictor columns ni tekshiring. Churn natijasidan keyin paydo bo'lgan ustunlarni kiritmang.
+7. Data Quality -> Churn Analysis -> Train & Evaluate -> tasdiqlang -> Train models.
+8. Natijalarni ko'ring. Predict sahifasida Individual yoki Batch CSV/XLSX tanlang.
+9. Export hisobotni yuklab oling.
+10. XGBoost ixtiyoriy: python -m pip install xgboost; keyin checkboxni belgilang.
+Hech qanday API key kerak emas. Haqiqiy mijoz ma'lumotlarini public serverga yuklamang.

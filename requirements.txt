@@ -1,0 +1,8 @@
+streamlit>=1.51,<2
+pandas>=2.2,<4
+numpy>=1.26,<3
+scikit-learn>=1.5,<2
+plotly>=6,<8
+xlsxwriter>=3.2,<4
+openpyxl>=3.1,<4
+threadpoolctl>=3,<4
